@@ -1,0 +1,144 @@
+/*#000352*/
+
+.penguin {
+  --skin: red;
+  --belly: white;
+  --beak: orange;
+  position: relative;
+  margin: auto;
+  display: block;
+  margin-top: 5%;
+  width: 300px;
+  height: 300px;
+}
+
+.penguin-top {
+  top: 10%;
+  left: 25%;
+  background: var(--skin);
+  width: 15%;
+  height: 25%;
+  border-radius: 65% 65% 60% 60%;
+  z-index: 0;
+}
+
+.penguin-bottom {
+  top: 25%;
+  left: 23.5%;
+  background: var(--skin);
+  width: 16%;
+  height: 30%;
+  border-radius: 80% 80% 45% 45%;
+  z-index: 0;
+}
+
+.right-hand {
+  top: 22%;
+  left: 62%;
+  background: yellow;
+  width: 30%;
+  height: 60%;
+  border-radius: 30% 30% 120% 30%;
+  transform: rotate(330deg);
+  z-index: 1;
+}
+
+.left-hand {
+  top: 0%;
+  left: 75%;
+  background: var(--skin);
+  width: 30%;
+  height: 60%;
+  transform: rotate(-45deg);
+  border-radius: 30% 30% 30% 120%;
+  z-index: 1;
+}
+
+.right-cheek {
+  top: 11%;
+  left: 32%;
+  background: var(--belly);
+  width: 68%;
+  height: 74%;
+  border-radius: 70% 72% 62% 60%;
+}
+
+.belly {
+  top: 65%;
+  left: 18%;
+  background: var(--belly);
+  width: 89%;
+  height: 105%;
+  border-radius: 122% 118% 98% 102%;
+}
+
+.right-feet {
+  top: 85%;
+  left: 60%;
+  background: var(--beak);
+  width: 15%;
+  height: 30%;
+  border-radius: 50% 50% 50% 50%;
+  transform: rotate(-80deg);
+  z-index: 0;
+}
+
+.left-feet {
+  top: 85%;
+  left: 25%;
+  background: var(--beak);
+  width: 15%;
+  height: 30%;
+  border-radius: 50% 50% 50% 50%;
+  transform: rotate(80deg);
+  z-index: 0;
+}
+
+.left-eye {
+  top: 30%;
+  left: 60%;
+  background: black;
+  width: 15%;
+  height: 17%;
+  border-radius: 50%;
+}
+
+.sparkle {
+  top: 25%;
+  left: 59%;
+  background: white;
+  width: 35%;
+  height: 35%;
+  border-radius: 50%;
+}
+
+.blush-left {
+  top: 59%;
+  left: 60%;
+  background: pink;
+  width: 11%;
+  height: 9%;
+  border-radius: 50%;
+}
+
+.beak-top {
+  top: 60%;
+  left: 80%;
+  background: var(--beak);
+  width: 20%;
+  height: 10%;
+  border-radius: 50%;
+}
+
+.beak-bottom {
+  top: 62%;
+  left: 80%;
+  background: var(--beak);
+  width: 16%;
+  height: 10%;
+  border-radius: 50%;
+}
+
+.penguin * {
+  position: absolute;
+}
